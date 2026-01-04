@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 56-O-Auth-Security
+  secret:
+    oauth:
+      client:
+        registration:
+          github:
+            clientId: Ov23li7EJ1IM95Ke3xMg
+            clientSecret: b885fffbd34a91b86992725dec43abb9b6d0eb61
+
+server:
+  port: 7070
